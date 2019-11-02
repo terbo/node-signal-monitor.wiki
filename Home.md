@@ -16,6 +16,11 @@ are its goals.
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
 | Background on sigmon, its goals, uses, etc | Software & Hardware setup and configuration | Details on current development activity | Assorted info, related projects, useful links, standards, security ..
 
+## Security & Privacy
+
+[Security](Security) and privacy concerns abound.. be sure to understand the implications. 
+
+
 ## Help, contributing
 
 This project is estimated to be semi-stabalized at around the .5 version mark, or in the next 4-6 weeks. Unfortunately, I am not a programmer -- I just have a pretty large junk bin of broken keyboards, and an idea for functionality I have yet to discover in a format that I can utilize.
