@@ -5,6 +5,6 @@
 - [Snow Crash](https://en.wikipedia.org/wiki/Snow_Crash) - Neal Stephenson 
 
 
-		Synergyizing cybernetics and biology to a degree just short of a fully modified cyborg, I envisioned gargoyles as the prototypical embodiment of [full spectrum dominance]https://en.wikipedia.org/wiki/Full-spectrum_dominance) - theoretical oversight and introspection into as many communication and signal transmissions in as many ranges of the [electro-magnetic spectrum](https://en.wikipedia.org/wiki/Electromagnetic_spectrum) as ones equipment permits.. or can interpret...
+Synergyizing cybernetics and biology to a degree just short of a fully modified cyborg, I envisioned gargoyles as the prototypical embodiment of [full spectrum dominance]https://en.wikipedia.org/wiki/Full-spectrum_dominance) - theoretical oversight and introspection into as many communication and signal transmissions in as many ranges of the [electro-magnetic spectrum](https://en.wikipedia.org/wiki/Electromagnetic_spectrum) as ones equipment permits.. or can interpret...
 
 
