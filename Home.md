@@ -20,10 +20,13 @@ are its goals.
 
 This project is estimated to be semi-stabalized at around the .5 version mark, or in the next 4-6 weeks. Unfortunately, I am not a programmer -- I just have a pretty large junk bin of broken keyboards, and an idea for functionality I have yet to discover in a format that I can utilize.
 
-Any suggestions, contributions, pushes, or issues are welcomed and encouraged.
+Any and all suggestions, contributions, pushes, or issues are welcomed and encouraged.
 
 
 ## Open Source
 
 This is unusually free, open-source software, and while no specific terms have been mentioned, there is absolutely *no* warranty, guarantee, expectation of performance, data longevity, or security, included with access to this suite.
 
+
+##### Conception
+... _scanning retinas in all directions, doing background checks on everyone within a thousand yards, seeing everything in visual light, infrared, millimeter-wave radar, and ultrasound all at once. You think they're talking to you, but they're actually poring over the credit record of some stranger on the other side of the room, or identifying the make and model of airplanes flying overhead ... _ - re; gargoyles, Snow Crash
