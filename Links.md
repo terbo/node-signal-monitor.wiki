@@ -1,16 +1,18 @@
 # Interesting links/info
 
-<https://www.lowtechmagazine.com/2015/10/how-to-build-a-low-tech-internet.html>: Low-tech Wifi - a writeup on the design and utilization of different community and mesh wireless networks found around the world
+<https://www.lowtechmagazine.com/2015/10/how-to-build-a-low-tech-internet.html> 
+Low-tech Wifi - a writeup on the design and utilization of different community and mesh wireless networks found around the world
 
 ## Tamos Software
-<https://www.tamos.com/products/wifi-site-survey/technotes.php>: A comprehensive comparison of various wireless cards and their faults/strengths in multiple roles surrounding wireless surveys.
-
+<https://www.tamos.com/products/wifi-site-survey/technotes.php> 
+A comprehensive comparison of various wireless cards and their faults/strengths in multiple roles surrounding wireless surveys.
 
 # Other software
 
 
 ## Kismet
-<https://kismetwireless.net>: One of the oldest and longest maintained wireless monitoring projects, Kismet is currently undergoing new development, and is worth checking out!
+<https://kismetwireless.net> 
+One of the oldest and longest maintained wireless monitoring projects, Kismet is currently undergoing new development, and is worth checking out!
 
 ## Snoopy
 
@@ -21,7 +23,8 @@ Perhaps the first open source project specifically designed to collect and monit
 Unfortunately the code was difficult to maintain (hack-a-thon perl formatting I think?). It was kept alive for some time in snoopy-ng's code and by the community, but today it is mostly unuseable - with an additional nail being the fairly nice GUI it utilized, required specific integration and setup. 
 
 ## Probr
-<http://probr.ch/>: The most recent and polished suite designed to monitor wifi probes specifically, this project was produced as a master's project, but has gone unmaintained, and didn't seem to have much exposure. 
+<http://probr.ch/> 
+The most recent and polished suite designed to monitor wifi probes specifically, this project was produced as a master's project, but has gone unmaintained, and didn't seem to have much exposure. 
 
 
 ## WiWo
@@ -38,6 +41,13 @@ The original inspiration ..
 ## Aircrack-ng
 
 The wireless security suite with the most Hollywood cameos - <https://www.aircrack-ng.org/>
+
+## PDF's
+
+<https://www.usenix.org/legacy/event/sec06/tech/full_papers/franklin/franklin.pdf> 
+*Passive Data Link Layer 802.11 Wireless Device Driver Fingerprinting* 
+
+Great writeup on 802.11 and different fingerprinting approaches. 
 
 ## Videos
 
