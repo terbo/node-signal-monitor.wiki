@@ -31,5 +31,7 @@ This is unusually free, open-source software, and while no specific terms have b
 
 
 
-#### Conception
-... _scanning retinas in all directions, doing background checks on everyone within a thousand yards, seeing everything in visual light, infrared, millimeter-wave radar, and ultrasound all at once. You think they're talking to you, but they're actually poring over the credit record of some stranger on the other side of the room, or identifying the make and model of airplanes flying overhead_  ...  - re; gargoyles, Snow Crash
+#### EOF
+Sigmon, a [gargoyles](Gargoyles) little brother..  
+
+
