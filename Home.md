@@ -12,7 +12,7 @@ are its goals.
 
 ## Navigation
 
-| [About Sigmon](Sigmon-overview) | [Setup](Setup-Configuration)       | [Development](Development) | [Further Information](Links)
+| [About Sigmon](Overview) | [Setup](Setup)       | [Development](Development) | [Further Information](Links)
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
 | Background on sigmon, its goals, uses, etc | Software & Hardware setup and configuration | Details on current development activity | Assorted info, related projects, useful links, standards, security ..
 
@@ -33,10 +33,5 @@ Any and all suggestions, contributions, pushes, or issues are welcomed and encou
 This is unusually free, open-source software, and while no specific terms have been mentioned, there is absolutely *no* warranty, guarantee, expectation of performance, data longevity, or security, included with access to this suite.
 
 
-
-
-
 #### EOF
 Sigmon, a [gargoyles](Gargoyles) little brother..  
-
-
