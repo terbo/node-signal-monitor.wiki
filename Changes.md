@@ -6,7 +6,7 @@ While it is sometimes difficult to follow the intention to make fairly atomic, c
 
 #### Yamls everywhere, new logger, more modules, CLI layouts
 
-Not yet published, most likely after current redesign is completed. Apparently pushed a bunch of new code, which doesn't quite work yet. Just trying to keep track.. Noteably either all packets are being rejected because of a number of typos or broadcast type packets are being added to the DB.
+Not yet published, most likely after current redesign is completed. f new code, which doesn't quite work yet. Just trying to keep track.. Noteably either all packets are being rejected because of a number of typos or broadcast type packets are being added to the DB. -- Well, that is fixed, now to fix the checkDevice function.
 
 #### YAML config
 
