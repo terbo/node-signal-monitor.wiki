@@ -12,7 +12,7 @@ are its goals.
 
 ## Navigation
 
-| [About Sigmon](Overview) | [Setup](Setup)       | [Development](Development) | [Further Information](Links)
+| [About Sigmon](What) | [Setup](Setup)       | [Development](Development) | [Further Information](Links)
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
 | Background on sigmon, its goals, uses, etc | Software & Hardware setup and configuration | Details on current development activity | Assorted info, related projects, useful links, standards, security ..
 
